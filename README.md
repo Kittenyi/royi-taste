@@ -2,7 +2,7 @@
 
 Royi 的话语体系与写作品味。给 Royi 写口播稿、小红书文案、标题时用的 Skill。
 
-改编自 [oil-oil/oil-tone](https://github.com/oil-oil/oil-tone)（MIT），按 Royi 的声音与规则重写。Royi 的共用规则（选题、分镜、风控、封面、分工）见 [royi-rules](https://github.com/Kittenyi/royi-rules)；本仓库只管“说话的样子”。
+改编自 [oil-oil/oil-tone](https://github.com/oil-oil/oil-tone)（MIT），按 Royi 的声音与规则重写。Royi 的共用规则（选题、分镜、风控、封面、分工）在私有仓库里单独维护；本仓库只管“说话的样子”。
 
 ## 它是什么
 
